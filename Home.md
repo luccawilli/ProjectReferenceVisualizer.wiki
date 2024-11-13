@@ -7,7 +7,8 @@ Darunter muss man im Feld “Namen des zu visualiserenden Projektes” einen Pro
 Anhand dieser Eingaben kann man dann auf “Start” klicken.
 Das Resultat der Eingabe erscheint dann im “Ausgabe” Feld.
 
-![Unbenannt](https://github.com/user-attachments/assets/880a7897-2d6a-47be-a8ab-922efa50e1e5)
+![grafik](https://github.com/user-attachments/assets/fbdd75d7-3776-4829-90bb-09a43f420514)
+
 
 Dessen Inhalt kann man nun auf der Webseite “ ” oder besser auf “ “ einfügen.
 yuml erstellt automatisch eine Grafik, welche man gratis verwenden kann.
